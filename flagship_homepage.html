@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LILITH.DAY — Digital Laboratory & Web Utilities</title>
+    <meta name="description" content="A digital laboratory focused on AI synthesis and visual refinement. Home to SI Brief and Hala Glow Utility.">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7496723622397012"
+     crossorigin="anonymous"></script>
+    
+    <!-- Google Fonts: Editorial Playfair Display & Geometric Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        obsidian: '#08080a',
+                        cardBg: '#101014',
+                        cardHover: '#16161c',
+                        accent: '#818cf8',
+                        accentDark: '#4f46e5'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Base Smooth Styling */
+        html {
+            scroll-behavior: smooth;
+            background-color: #08080a;
+            color: #f3f4f6;
+        }
+
+        /* Subtle High-Frequency Grid Pattern */
+        .bg-grid {
+            background-size: 32px 32px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+
+        /* Refined Subtle Glow */
+        .glow-subtle {
+            box-shadow: 0 0 50px -10px rgba(99, 102, 241, 0.12);
+        }
+
+        /* Card Hover Animations */
+        .product-card {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 30px -5px rgba(99, 102, 241, 0.15);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased bg-obsidian text-gray-200 min-h-screen flex flex-col justify-between bg-grid relative selection:bg-indigo-500 selection:text-white">
+
+    <!-- TOP NAVIGATION BAR -->
+    <header class="w-full border-b border-white/10 bg-obsidian/80 backdrop-blur-md sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Brand Mark -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-8 h-8 rounded-lg bg-white text-obsidian flex items-center justify-center font-serif font-bold text-lg group-hover:bg-indigo-400 group-hover:text-white transition-colors">
+                    L
+                </div>
+                <span class="font-serif font-bold text-xl tracking-tight text-white group-hover:text-gray-300 transition-colors">
+                    LILITH<span class="text-indigo-400">.DAY</span>
+                </span>
+            </a>
+
+            <!-- Right Nav & Status -->
+            <div class="flex items-center gap-4 sm:gap-6">
+                <!-- Status Badge -->
+                <div class="hidden sm:flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-gray-400">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span>All Systems Operational</span>
+                </div>
+
+                <!-- Contact Trigger Button -->
+                <button id="nav-email-btn" class="px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-mono text-gray-200 transition-all flex items-center gap-2">
+                    <svg class="w-3.5 h-3.5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 002-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    <span id="nav-email-text">business@lilith.day</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-6xl mx-auto px-6 py-16 sm:py-24 flex-grow w-full">
+        
+        <!-- HERO SECTION -->
+        <section class="max-w-3xl mb-20">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-mono mb-6">
+                <span>EDITORIAL DIGITAL LAB</span>
+            </div>
+            
+            <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-normal leading-[1.08] tracking-tight text-white mb-8">
+                Crafting Purpose-Built Web Tools & <i class="font-serif italic font-light text-indigo-300">Curated Intelligence.</i>
+            </h1>
+            
+            <p class="text-lg sm:text-xl text-gray-400 font-light leading-relaxed">
+                A digital laboratory focused on AI synthesis and visual refinement. Designed with speed, precision, and zero clutter.
+            </p>
+        </section>
+
+        <!-- PRODUCTS GRID (DIRECT CLICKABLE CARDS) -->
+        <section id="tools" class="space-y-8">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                <h2 class="text-xs font-mono text-gray-400 tracking-widest uppercase">Flagship Tools & Publications</h2>
+                <span class="text-xs font-mono text-indigo-400">02 PROJECTS AVAILABLE</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- CARD 1: SI.LILITH.DAY -->
+                <div onclick="window.open('https://si.lilith.day/', '_blank')" 
+                     class="product-card group cursor-pointer bg-cardBg border border-white/10 hover:border-indigo-500/40 rounded-2xl p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden">
+                    
+                    <div>
+                        <!-- Header & Badges -->
+                        <div class="flex items-center justify-between mb-8">
+                            <span class="text-xs font-mono text-gray-400 group-hover:text-indigo-400 transition-colors">
+                                si.lilith.day
+                            </span>
+                            <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center gap-1.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live Daily
+                            </span>
+                        </div>
+
+                        <!-- Title -->
+                        <h3 class="font-serif text-3xl sm:text-4xl text-white mb-4 group-hover:text-indigo-300 transition-colors">
+                            SI Brief
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm leading-relaxed mb-8 font-light">
+                            Daily AI & Superintelligence brief. 3–5 high-impact stories curated every day with concise analysis on why they matter.
+                        </p>
+                    </div>
+
+                    <!-- Action Link Box -->
+                    <div class="pt-6 border-t border-white/5 flex items-center justify-between text-xs font-mono">
+                        <span class="text-gray-500 group-hover:text-gray-300 transition-colors">LAUNCH BRIEFING</span>
+                        <div class="w-8 h-8 rounded-full bg-white/5 group-hover:bg-indigo-500 text-white flex items-center justify-center transition-all group-hover:translate-x-1">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2: HALA.LILITH.DAY -->
+                <div onclick="window.open('https://hala.lilith.day/', '_blank')" 
+                     class="product-card group cursor-pointer bg-cardBg border border-white/10 hover:border-indigo-500/40 rounded-2xl p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden">
+                    
+                    <div>
+                        <!-- Header & Badges -->
+                        <div class="flex items-center justify-between mb-8">
+                            <span class="text-xs font-mono text-gray-400 group-hover:text-indigo-400 transition-colors">
+                                hala.lilith.day
+                            </span>
+                            <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 flex items-center gap-1.5">
+                                Utility Tool
+                            </span>
+                        </div>
+
+                        <!-- Title -->
+                        <h3 class="font-serif text-3xl sm:text-4xl text-white mb-4 group-hover:text-indigo-300 transition-colors">
+                            Hala Glow
+                        </h3>
+
+                        <!-- Description -->
+                        <p class="text-gray-400 text-sm leading-relaxed mb-8 font-light">
+                            A minimal, elegant web utility for generating instant image glow, ambient light bloom, and subtle lighting effects.
+                        </p>
+                    </div>
+
+                    <!-- Action Link Box -->
+                    <div class="pt-6 border-t border-white/5 flex items-center justify-between text-xs font-mono">
+                        <span class="text-gray-500 group-hover:text-gray-300 transition-colors">OPEN GLOW UTILITY</span>
+                        <div class="w-8 h-8 rounded-full bg-white/5 group-hover:bg-indigo-500 text-white flex items-center justify-center transition-all group-hover:translate-x-1">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="mt-28 p-10 sm:p-12 rounded-2xl bg-cardBg border border-white/10 text-center relative overflow-hidden glow-subtle">
+            <h2 class="font-serif text-3xl sm:text-4xl text-white mb-4">Direct Contact & Inquiries</h2>
+            <p class="text-gray-400 text-sm sm:text-base max-w-xl mx-auto mb-8 font-light">
+                Have questions, partnership proposals, or feedback regarding our web tools?
+            </p>
+            
+            <button id="main-email-btn" class="px-8 py-4 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition-all shadow-lg shadow-indigo-600/20 inline-flex items-center gap-3">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 002-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                <span id="main-email-text">business@lilith.day</span>
+            </button>
+            <p class="text-xs font-mono text-gray-500 mt-4">Click to copy email address & trigger mail application.</p>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="w-full border-t border-white/10 py-8 bg-obsidian text-xs font-mono text-gray-500">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+                <span class="text-white font-semibold font-serif">LILITH.DAY</span>
+                <span>© 2026</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="https://si.lilith.day/" target="_blank" class="hover:text-white transition-colors">SI.LILITH.DAY</a>
+                <a href="https://hala.lilith.day/" target="_blank" class="hover:text-white transition-colors">HALA.LILITH.DAY</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE SCRIPT (EMAIL COPY & MAILTO) -->
+    <script>
+        const targetEmail = 'business@lilith.day';
+
+        function handleEmailClick(btnTextEl) {
+            // Copy to clipboard
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(targetEmail).then(() => {
+                    const original = btnTextEl.textContent;
+                    btnTextEl.textContent = 'Copied to Clipboard!';
+                    setTimeout(() => {
+                        btnTextEl.textContent = original;
+                    }, 2000);
+                }).catch(() => {});
+            }
+
+            // Fallback direct mailto
+            setTimeout(() => {
+                window.location.href = `mailto:${targetEmail}`;
+            }, 250);
+        }
+
+        document.getElementById('nav-email-btn').addEventListener('click', (e) => {
+            e.stopPropagation();
+            handleEmailClick(document.getElementById('nav-email-text'));
+        });
+
+        document.getElementById('main-email-btn').addEventListener('click', (e) => {
+            e.stopPropagation();
+            handleEmailClick(document.getElementById('main-email-text'));
+        });
+    </script>
+</body>
+</html>
